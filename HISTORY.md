@@ -1,5 +1,8 @@
 # 발견 이력
 
+## 2026-11-29 23:17 UTC
+- 💬 **[Google Dev Forum]** [Request to Postpone gemini-2.5-pro-preview-tts Deprecation Due to Long-Form & Prosody Regressions in gemini-3.8-flash-tts](https://discuss.ai.google.dev/t/request-to-postpone-gemini-2-5-pro-preview-tts-deprecation-due-to-long-form-prosody-regressions-in-gemini-3-8-flash-tts/207017)
+
 ## 2026-11-28 11:29 UTC
 - 💬 **[Google Dev Forum]** [Best Practices for Using Gemini API With a Shopify Product Catalogue](https://discuss.ai.google.dev/t/best-practices-for-using-gemini-api-with-a-shopify-product-catalogue/206482)
 
