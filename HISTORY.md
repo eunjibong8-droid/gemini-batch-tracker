@@ -1,5 +1,8 @@
 # 발견 이력
 
+## 2026-12-04 22:24 UTC
+- 💬 **[Google Dev Forum]** [[Gemini app: custom apps] MCP account linking fails when sign-in returns to a different web build](https://discuss.ai.google.dev/t/gemini-app-custom-apps-mcp-account-linking-fails-when-sign-in-returns-to-a-different-web-build/209599)
+
 ## 2026-11-29 23:17 UTC
 - 💬 **[Google Dev Forum]** [Request to Postpone gemini-2.5-pro-preview-tts Deprecation Due to Long-Form & Prosody Regressions in gemini-3.8-flash-tts](https://discuss.ai.google.dev/t/request-to-postpone-gemini-2-5-pro-preview-tts-deprecation-due-to-long-form-prosody-regressions-in-gemini-3-8-flash-tts/207017)
 
