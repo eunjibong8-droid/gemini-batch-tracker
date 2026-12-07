@@ -1,5 +1,8 @@
 # 발견 이력
 
+## 2026-12-07 02:00 UTC
+- 🐙 **[GitHub (googleapis/js-genai)]** [files.download with a File object requests the wrong file when the file ID contains a dash (batch output files)](https://github.com/googleapis/js-genai/issues/2255)
+
 ## 2026-12-05 13:06 UTC
 - 🐙 **[GitHub (googleapis/js-genai)]** [Pager: documents.list({parent}) stops after the first page, and list() writes pageToken into the caller's config](https://github.com/googleapis/js-genai/issues/2253)
 - 💬 **[Google Dev Forum]** [[Feature Request / R&D] Architecture proposal: hybrid local indexing, episode registry, and behavior matrix persistent memory mode ("Old Friend Mode")](https://discuss.ai.google.dev/t/feature-request-r-d-architecture-proposal-hybrid-local-indexing-episode-registry-and-behavior-matrix-persistent-memory-mode-old-friend-mode/209755)
