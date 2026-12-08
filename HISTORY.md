@@ -1,5 +1,8 @@
 # 발견 이력
 
+## 2026-12-08 01:48 UTC
+- 💬 **[Google Dev Forum]** [Vertex AI batch prediction drops 4K gemini-3-pro-image results (size limit) and ignores imageOutputOptions](https://discuss.ai.google.dev/t/vertex-ai-batch-prediction-drops-4k-gemini-3-pro-image-results-size-limit-and-ignores-imageoutputoptions/210720)
+
 ## 2026-12-07 02:00 UTC
 - 🐙 **[GitHub (googleapis/js-genai)]** [files.download with a File object requests the wrong file when the file ID contains a dash (batch output files)](https://github.com/googleapis/js-genai/issues/2255)
 
