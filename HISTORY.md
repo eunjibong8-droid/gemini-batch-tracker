@@ -1,5 +1,8 @@
 # 발견 이력
 
+## 2026-12-09 11:03 UTC
+- 💬 **[Google Dev Forum]** [Clarification on countTokens coverage, pricing, and thinking output limits in generateContent](https://discuss.ai.google.dev/t/clarification-on-counttokens-coverage-pricing-and-thinking-output-limits-in-generatecontent/211267)
+
 ## 2026-12-08 01:48 UTC
 - 💬 **[Google Dev Forum]** [Vertex AI batch prediction drops 4K gemini-3-pro-image results (size limit) and ignores imageOutputOptions](https://discuss.ai.google.dev/t/vertex-ai-batch-prediction-drops-4k-gemini-3-pro-image-results-size-limit-and-ignores-imageoutputoptions/210720)
 
