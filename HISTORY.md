@@ -1,5 +1,9 @@
 # 발견 이력
 
+## 2026-12-10 16:36 UTC
+- 💬 **[Google Dev Forum]** [[Bug] Polling GET /interactions/{id} wrongly counts against model RPM & RPD limits](https://discuss.ai.google.dev/t/bug-polling-get-interactions-id-wrongly-counts-against-model-rpm-rpd-limits/212080)
+- 💬 **[Google Dev Forum]** [Feature Request / RFC: Tier-2 Interactive Flex-Wave API (:streamFanoutWave) for High-Concurrency Read-Only IDE & CLI Agent Swarms](https://discuss.ai.google.dev/t/feature-request-rfc-tier-2-interactive-flex-wave-api-streamfanoutwave-for-high-concurrency-read-only-ide-cli-agent-swarms/212071)
+
 ## 2026-12-09 11:03 UTC
 - 💬 **[Google Dev Forum]** [Clarification on countTokens coverage, pricing, and thinking output limits in generateContent](https://discuss.ai.google.dev/t/clarification-on-counttokens-coverage-pricing-and-thinking-output-limits-in-generatecontent/211267)
 
