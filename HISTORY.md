@@ -1,5 +1,9 @@
 # 발견 이력
 
+## 2026-12-16 15:12 UTC
+- 💬 **[Google Dev Forum]** [[Bug] gemini-4-hydrogen constrained decoding with responseJsonSchema avoids/corrupts compact )," (closing paren followed by comma)](https://discuss.ai.google.dev/t/bug-gemini-4-hydrogen-constrained-decoding-with-responsejsonschema-avoids-corrupts-compact-closing-paren-followed-by-comma/214730)
+- 💬 **[Google Dev Forum]** [[Bug] gemini-3.8-flash-tts / flash-lite-tts: concurrent requests hang with no response (no 429/503), even tiny ones](https://discuss.ai.google.dev/t/bug-gemini-3-8-flash-tts-flash-lite-tts-concurrent-requests-hang-with-no-response-no-429-503-even-tiny-ones/214577)
+
 ## 2026-12-10 16:36 UTC
 - 💬 **[Google Dev Forum]** [[Bug] Polling GET /interactions/{id} wrongly counts against model RPM & RPD limits](https://discuss.ai.google.dev/t/bug-polling-get-interactions-id-wrongly-counts-against-model-rpm-rpd-limits/212080)
 - 💬 **[Google Dev Forum]** [Feature Request / RFC: Tier-2 Interactive Flex-Wave API (:streamFanoutWave) for High-Concurrency Read-Only IDE & CLI Agent Swarms](https://discuss.ai.google.dev/t/feature-request-rfc-tier-2-interactive-flex-wave-api-streamfanoutwave-for-high-concurrency-read-only-ide-cli-agent-swarms/212071)
