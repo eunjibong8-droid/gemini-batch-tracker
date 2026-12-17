@@ -1,5 +1,8 @@
 # 발견 이력
 
+## 2026-12-17 10:22 UTC
+- 🐙 **[GitHub (googleapis/js-genai)]** [InlinedResponse does not have `metadata` declared](https://github.com/googleapis/js-genai/issues/1191)
+
 ## 2026-12-16 15:12 UTC
 - 💬 **[Google Dev Forum]** [[Bug] gemini-4-hydrogen constrained decoding with responseJsonSchema avoids/corrupts compact )," (closing paren followed by comma)](https://discuss.ai.google.dev/t/bug-gemini-4-hydrogen-constrained-decoding-with-responsejsonschema-avoids-corrupts-compact-closing-paren-followed-by-comma/214730)
 - 💬 **[Google Dev Forum]** [[Bug] gemini-3.8-flash-tts / flash-lite-tts: concurrent requests hang with no response (no 429/503), even tiny ones](https://discuss.ai.google.dev/t/bug-gemini-3-8-flash-tts-flash-lite-tts-concurrent-requests-hang-with-no-response-no-429-503-even-tiny-ones/214577)
