@@ -1,5 +1,8 @@
 # 발견 이력
 
+## 2026-12-20 15:59 UTC
+- 💬 **[Google Dev Forum]** [Feature Request: Batch status polling endpoint (interactions:batchGet) for background Interactions API](https://discuss.ai.google.dev/t/feature-request-batch-status-polling-endpoint-interactions-batchget-for-background-interactions-api/216324)
+
 ## 2026-12-17 10:22 UTC
 - 🐙 **[GitHub (googleapis/js-genai)]** [InlinedResponse does not have `metadata` declared](https://github.com/googleapis/js-genai/issues/1191)
 
