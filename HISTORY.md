@@ -1,5 +1,8 @@
 # 발견 이력
 
+## 2026-12-21 19:43 UTC
+- 💬 **[Google Dev Forum]** [Custom TTS voice: inconsistent narration pacing between test and batch generation](https://discuss.ai.google.dev/t/custom-tts-voice-inconsistent-narration-pacing-between-test-and-batch-generation/216771)
+
 ## 2026-12-20 15:59 UTC
 - 💬 **[Google Dev Forum]** [Feature Request: Batch status polling endpoint (interactions:batchGet) for background Interactions API](https://discuss.ai.google.dev/t/feature-request-batch-status-polling-endpoint-interactions-batchget-for-background-interactions-api/216324)
 
