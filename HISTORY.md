@@ -1,5 +1,8 @@
 # 발견 이력
 
+## 2026-12-22 02:00 UTC
+- 🐙 **[GitHub (googleapis/js-genai)]** [feat(decisions): support shared or cached criteria across questions in a single decisions.create() batch call](https://github.com/googleapis/js-genai/issues/2316)
+
 ## 2026-12-21 19:43 UTC
 - 💬 **[Google Dev Forum]** [Custom TTS voice: inconsistent narration pacing between test and batch generation](https://discuss.ai.google.dev/t/custom-tts-voice-inconsistent-narration-pacing-between-test-and-batch-generation/216771)
 
