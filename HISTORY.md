@@ -1,5 +1,8 @@
 # 발견 이력
 
+## 2026-12-23 08:59 UTC
+- 💬 **[Google Dev Forum]** [[False Positive] 403 PERMISSION_DENIED / TOS_VIOLATION on Official Antigravity Desktop (Appeal Pending > 6 Days, Google One AI Pro)](https://discuss.ai.google.dev/t/false-positive-403-permission-denied-tos-violation-on-official-antigravity-desktop-appeal-pending-6-days-google-one-ai-pro/217121)
+
 ## 2026-12-22 02:00 UTC
 - 🐙 **[GitHub (googleapis/js-genai)]** [feat(decisions): support shared or cached criteria across questions in a single decisions.create() batch call](https://github.com/googleapis/js-genai/issues/2316)
 
