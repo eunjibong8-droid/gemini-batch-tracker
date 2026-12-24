@@ -1,5 +1,9 @@
 # 발견 이력
 
+## 2026-12-24 08:32 UTC
+- 💬 **[Google Dev Forum]** [Why do only some requests in a Vertex AI batch fail with Code 7?](https://discuss.ai.google.dev/t/why-do-only-some-requests-in-a-vertex-ai-batch-fail-with-code-7/217418)
+- 💬 **[Google Dev Forum]** [Manual billing sync request – 402 "prepayment credits are depleted" despite positive Prepay balance](https://discuss.ai.google.dev/t/manual-billing-sync-request-402-prepayment-credits-are-depleted-despite-positive-prepay-balance/217417)
+
 ## 2026-12-23 08:59 UTC
 - 💬 **[Google Dev Forum]** [[False Positive] 403 PERMISSION_DENIED / TOS_VIOLATION on Official Antigravity Desktop (Appeal Pending > 6 Days, Google One AI Pro)](https://discuss.ai.google.dev/t/false-positive-403-permission-denied-tos-violation-on-official-antigravity-desktop-appeal-pending-6-days-google-one-ai-pro/217121)
 
