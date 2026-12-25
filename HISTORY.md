@@ -1,5 +1,8 @@
 # 발견 이력
 
+## 2026-12-25 16:22 UTC
+- 💬 **[Google Dev Forum]** [Clarification of Gemini API Terms – Individual AI learning project in Germany](https://discuss.ai.google.dev/t/clarification-of-gemini-api-terms-individual-ai-learning-project-in-germany/217909)
+
 ## 2026-12-24 08:32 UTC
 - 💬 **[Google Dev Forum]** [Why do only some requests in a Vertex AI batch fail with Code 7?](https://discuss.ai.google.dev/t/why-do-only-some-requests-in-a-vertex-ai-batch-fail-with-code-7/217418)
 - 💬 **[Google Dev Forum]** [Manual billing sync request – 402 "prepayment credits are depleted" despite positive Prepay balance](https://discuss.ai.google.dev/t/manual-billing-sync-request-402-prepayment-credits-are-depleted-despite-positive-prepay-balance/217417)
