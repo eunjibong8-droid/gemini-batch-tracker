@@ -1,5 +1,8 @@
 # 발견 이력
 
+## 2027-01-01 22:08 UTC
+- 💬 **[Google Dev Forum]** [Important apply please](https://discuss.ai.google.dev/t/important-apply-please/220345)
+
 ## 2026-12-29 12:09 UTC
 - 💬 **[Google Dev Forum]** [Flex tier API is flawed](https://discuss.ai.google.dev/t/flex-tier-api-is-flawed/219440)
 
